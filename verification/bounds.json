@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "GaussianTilts.Certificate.theorem3",
+    "GaussianTilts.Certificate.lemma7",
+    "GaussianTilts.Certificate.corollary8",
+    "GaussianTilts.Certificate.theorem24",
+    "GaussianTilts.Certificate.corollary25",
+    "GaussianTilts.Certificate.proposition26",
+    "GaussianTilts.Certificate.lemma27",
+    "GaussianTilts.Certificate.proposition28",
+    "GaussianTilts.Certificate.theorem29",
+    "GaussianTilts.Certificate.proposition30",
+    "GaussianTilts.Certificate.proposition31",
+    "GaussianTilts.Certificate.jointLower",
+    "GaussianTilts.Certificate.capLower",
+    "GaussianTilts.Certificate.roundedOrder",
+    "GaussianTilts.Certificate.wordLower"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

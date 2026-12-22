@@ -1,0 +1,38 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "GaussianTilts.Certificate.theorem1",
+    "GaussianTilts.Certificate.proposition4",
+    "GaussianTilts.Certificate.theorem5",
+    "GaussianTilts.Certificate.proposition6",
+    "GaussianTilts.Certificate.lemma9",
+    "GaussianTilts.Certificate.lemma10",
+    "GaussianTilts.Certificate.corollary11",
+    "GaussianTilts.Certificate.theorem12",
+    "GaussianTilts.Certificate.proposition13",
+    "GaussianTilts.Certificate.lemma14",
+    "GaussianTilts.Certificate.corollary15",
+    "GaussianTilts.Certificate.proposition16",
+    "GaussianTilts.Certificate.conditionalWork",
+    "GaussianTilts.Certificate.estimation",
+    "GaussianTilts.Certificate.reverseStep",
+    "GaussianTilts.Certificate.oracleModel",
+    "GaussianTilts.Certificate.arbitrarySeed",
+    "GaussianTilts.Certificate.integerGrid",
+    "GaussianTilts.Certificate.pushforward",
+    "GaussianTilts.Certificate.externalWord",
+    "GaussianTilts.Certificate.unitSecond",
+    "GaussianTilts.Certificate.integerSigns",
+    "GaussianTilts.Certificate.stableSigns",
+    "GaussianTilts.Certificate.suffixBound",
+    "GaussianTilts.Certificate.signProgram",
+    "GaussianTilts.Certificate.signTape"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

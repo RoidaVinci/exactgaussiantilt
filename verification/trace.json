@@ -1,0 +1,13 @@
+{
+  "challenge_module": "GaussianTilts.TraceChallenge",
+  "solution_module": "GaussianTilts.TraceSolution",
+  "theorem_names": [
+    "GaussianTilts.Certificate.gaussianTrace"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

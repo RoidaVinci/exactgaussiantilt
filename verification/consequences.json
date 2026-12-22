@@ -1,0 +1,17 @@
+{
+  "challenge_module": "GaussianTilts.ConsequencesChallenge",
+  "solution_module": "GaussianTilts.ConsequencesSolution",
+  "theorem_names": [
+    "GaussianTilts.Certificate.dimensionOrder",
+    "GaussianTilts.Certificate.linearBudget",
+    "GaussianTilts.Certificate.growingTail",
+    "GaussianTilts.Certificate.growingMoment",
+    "GaussianTilts.Certificate.gaussianFirstBlock"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

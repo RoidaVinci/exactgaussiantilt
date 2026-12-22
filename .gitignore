@@ -1,0 +1,10 @@
+.lake/
+*.olean
+*.ilean
+*.olean.private
+*.olean.server
+*.trace
+*.log
+/comparison.json
+/*-report.json
+.DS_Store

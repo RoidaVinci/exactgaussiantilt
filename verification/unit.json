@@ -1,0 +1,32 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "GaussianTilts.Certificate.theorem2",
+    "GaussianTilts.Certificate.lemma18",
+    "GaussianTilts.Certificate.lemma19",
+    "GaussianTilts.Certificate.proposition20",
+    "GaussianTilts.Certificate.theorem21",
+    "GaussianTilts.Certificate.lemma22",
+    "GaussianTilts.Certificate.lemma23",
+    "GaussianTilts.Certificate.balancePolynomial",
+    "GaussianTilts.Certificate.signMGF",
+    "GaussianTilts.Certificate.probeScales",
+    "GaussianTilts.Certificate.fastForward",
+    "GaussianTilts.Certificate.unitNumerical",
+    "GaussianTilts.Certificate.proximalKernel",
+    "GaussianTilts.Certificate.proximalFinite",
+    "GaussianTilts.Certificate.proximalSimulation",
+    "GaussianTilts.Certificate.proximalGap",
+    "GaussianTilts.Certificate.proximalRelaxation",
+    "GaussianTilts.Certificate.proximalChi",
+    "GaussianTilts.Certificate.proximalKL",
+    "GaussianTilts.Certificate.proximalCorollary"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
